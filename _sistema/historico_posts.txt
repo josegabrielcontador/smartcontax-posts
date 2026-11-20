@@ -58,3 +58,5 @@
 2027-01-27 I institucional-onde-voce-esta | Na Smartcontax, a contabilidade é 100% digital e focada em clínicas odontológicas e da áre
 2027-01-28 C como-trabalhamos-raio-x | Antes de qualquer proposta, a Smartcontax começa pelos números.
 2027-01-29 I presumido-ou-real-primeiro-pagamento | Para empresas fora do Simples Nacional, a escolha entre Lucro Presumido e Lucro Real não é
+
+# 2026-11-20: revalidação. 10 posts corrigidos (Res. CGSN 194/2026, LC 224/2025, Lei 15.270, MP 1.399). Ver 2_Dezembro_2026/validacao_revalidacao_2026-11-20.txt

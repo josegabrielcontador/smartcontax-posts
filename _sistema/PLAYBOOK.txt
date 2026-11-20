@@ -37,11 +37,27 @@ PLAYBOOK MENSAL DE CONTEÚDO @smartcontax (Instagram)
  genérica ou o post é TROCADO. Na dúvida, não publica a afirmação.
 
 5. FATOS JÁ VERIFICADOS (rechecar a vigência antes de usar)
-- Opção pelo Simples Nacional: passou a ser em SETEMBRO do ano anterior (LC 214/2025; Res. CGSN 190/2026).
-  Não usar a regra antiga de janeiro.
-- Opção IBS/CBS "por fora" no Simples: semestral; setembro (cancelável até 30/11) e 1 a 31 de março para o 2º semestre.
-- Lei 15.270/2025: retenção de 10% de IR sobre dividendos acima de R$ 50 mil/mês por PF na mesma empresa;
-  tributação mínima no IRPF acima de R$ 600 mil/ano; regra de transição para lucros apurados até 2025.
+- Opção pelo Simples Nacional para 2027 (empresas já em atividade): 01/09 a 15/10/2026, pela Res. CGSN 186/2026
+  alterada pela Res. CGSN 194/2026 (DOU 28/09/2026). A antecipação está em resolução do CGSN, não no texto da LC 123
+  (o art. 16, §2º no Planalto ainda diz janeiro). NÃO afirmar "desde a LC 214/2025 a opção é em setembro" nem regra
+  permanente para 2028 em diante; dizer "acompanhe o calendário do Comitê Gestor". Início de atividade tem regra própria.
+- Opção IBS/CBS "por fora" no Simples: disponível em setembro e março, efeito no semestre seguinte (Manual CGSN).
+  1º sem/2027: opção 01/09 a 30/10/2026; cancelamento de ambas as opções 03/11 a 20/12/2026, irretratável.
+  2º sem/2027: janela em março de 2027 (Comitê Gestor). Atribuir ao Comitê Gestor, não "à Receita".
+- Lei 15.270/2025: retenção de 10% de IR SOBRE O TOTAL quando lucros pagos pela mesma PJ à mesma PF passam de
+  R$ 50 mil no mês; tributação mínima no IRPF acima de R$ 600 mil/ano (progressiva); IR zerado até R$ 5 mil/mês
+  (é redução, não isenção). ADIs 7.912/7.914/7.917 sem julgamento de mérito em 20/11/2026; há liminares individuais.
+- LC 224/2025: Presumido com percentuais de presunção +10% sobre a parte da receita anual acima de R$ 5 milhões
+  (IRPJ desde jan/2026, CSLL desde abr/2026). Não dizer que os percentuais do Presumido são "fixos".
+- Presumido x Real: Lei 9.430/1996 art. 26 §1º (Presumido: 1ª quota do 1º trimestre) e art. 3º parágrafo único
+  (Real anual: estimativa de janeiro). Quem é obrigado ao Real não escolhe.
+- 2026 (teste): só regime regular informa CBS/IBS nas notas; Simples ficou fora (LC 214 art. 348).
+- e-Financeira inclui instituições de pagamento (IN RFB 2.278/2025), com dados agregados. Não dizer que a Receita
+  cruza "cada PIX".
+- Imposto Seletivo e IPI em 2027: MP 1.399/2026 (alíquotas, efeitos a partir de 02/02/2027, depende de conversão)
+  e PEC 22/2026 (IPI sobre bens do IS) em tramitação. Evitar afirmações específicas até a definição.
+- Alíquota de referência da CBS 2027: Senado até 15/12/2026; sem deliberação, vale cálculo do TCU (11,3%).
+  Não afirmar número antes de confirmar em fonte oficial.
 - Odontologia: Anexo III do Simples; na Reforma, serviços de saúde com redução de 60% (LC 214/2025).
   Veterinária NÃO tem a mesma redução.
 - Presumido: opção manifestada com o pagamento da 1ª quota/quota única do 1º período (Lei 9.430/1996).

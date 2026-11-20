@@ -1,0 +1,41 @@
+REVALIDAÇÃO DE POSTS PENDENTES (execução de 20/11/2026)
+=========================================================
+Escopo: posts pendentes de 21/11 a 30/11/2026, todos os de dezembro/2026 (20) e, por precaução, janeiro/2027 (20).
+Dezembro já tinha 20 posts agendados: nenhum post novo criado nesta execução.
+
+MUDANÇA NORMATIVA ENCONTRADA
+- Resolução CGSN 194/2026 (25/09/2026, DOU 28/09/2026, altera a Res. CGSN 186/2026):
+  opção pelo Simples 2027 de 01/09 a 15/10/2026; opção IBS/CBS por fora (1º sem/2027) de 01/09 a 30/10/2026;
+  cancelamento de 03/11 a 20/12/2026 (irretratável). Antes: setembro e cancelamento até 30/11.
+  Fontes: DOU (cópia Fenacon) https://fenacon.org.br/wp-content/uploads/2026/09/Resolucao-CGSN-no-194-DE-25-DE-setembro-DE-2026-Resolucao-CGSN-no-194-DE-25-DE-setembro-DE-2026-DOU-Imprensa-Naciona.pdf
+          RFB https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade
+- LC 123 art. 16 §2º (Planalto) ainda diz janeiro: a antecipação vem das resoluções do CGSN, não da LC 214.
+- Janela de março/2027 para IBS/CBS por fora no 2º semestre: Manual CGSN do regime regular e P&R 2.27
+  https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Manual%20op%C3%A7%C3%A3o%20regime%20regular%20IBS%20e%20CBS%20no%20Simples%20Nacional.pdf
+- Encontrado na validação: LC 224/2025 (+10% na presunção do Presumido acima de R$ 5 mi), MP 1.399/2026 (IS),
+  PEC 22/2026 (IPI), prazo do Senado para a alíquota da CBS (15/12/2026), Lei 15.270 (10% sobre o total).
+
+POSTS CORRIGIDOS (legenda e/ou arte)                      Motivo
+24/11 sinais-regime-errado (slide 6 + legenda)            prazo Simples 15/10 (Res. 194); tirar "desde LC 214, setembro"
+26/11 simples-das-ou-por-fora (slides 3,4,5 + legenda)    prazos 30/10 e 20/12; março pelo Comitê Gestor; crédito só p/ cliente no regime regular
+01/12 checklist-dezembro (slide 2 + legenda)              prazo 15/10; cancelamento até 20/12; enumeração da legenda
+04/12 erros-nota-servico (slides 5,6 + legenda)           tirar "cruza PIX"; prazo de emissão municipal; "mais autuadas" sem fonte
+07/12 simples-x-presumido-clinica (slides 2,3,6 + leg.)   LC 224/2025 (presunção não é fixa); prazo 15/10 só p/ empresas em atividade
+29/12 retrospectiva-2026 (slides 2,3,5 + legenda)         teste 2026 só regime regular; 10% sobre o total; IR zerado (não isenção)
+04/01 2027-comecou-cbs (arte + legenda)                   PIS/Cofins extintos p/ todos; retirado IPI/IS (MP 1.399 e PEC 22 em aberto)
+06/01 cbs-clinica-presumido (só legenda)                  alíquota de referência terá sido definida até lá
+07/01 opcao-simples-setembro (todas as artes + legenda)   reescrito: prazo 15/10 (Res. 186/194), sem atribuir à LC 214, sem regra p/ 2028
+29/01 presumido-ou-real-primeiro-pagamento (só legenda)   Lei 9.430 arts. 3º e 26: Presumido 1º trimestre, Real anual estimativa de janeiro
+
+VALIDAÇÃO TRIPLA
+- V1 (orquestrador): DOU da Res. 194, RFB, Agência Gov, Planalto LC 123, LC 224 (RFB).
+- Rodada 1: V2 e V3 independentes apontaram os itens acima.
+- Rodada 2: V2 aprovou com 2 ajustes (IPI/IS em 04/01); V3 apontou 6 itens (10% sobre o total, Presumido x Real,
+  início de atividade em 07/12, prazo de emissão 04/12, legenda 01/12, IS). Todos corrigidos.
+- Rodada 3: V2 aprovou 100%. V3 sem objeções de fato; ajuste de precisão no slide 2 de 01/12 (cancelamento só 1º
+  semestre, irretratável) aplicado com a redação sugerida.
+
+PONTOS A RECHECAR NA PRÓXIMA EXECUÇÃO (20/12/2026)
+- Alíquota de referência da CBS (Senado até 15/12) e eventual adiamento opcional do 1º recolhimento da CBS.
+- MP 1.399/2026 (conversão até 31/12) e PEC 22/2026.
+- Posts de 04/01 e 06/01/2027.
