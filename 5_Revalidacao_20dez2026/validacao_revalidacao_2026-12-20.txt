@@ -1,0 +1,56 @@
+REVALIDAÇÃO DOS POSTS PENDENTES (21/12/2026 a 29/01/2027), execução de 20/12/2026
+==============================================================================
+
+Escopo: 26 posts pendentes no Metricool (6 de dezembro/2026 e 20 de janeiro/2027). Janeiro já tinha 20 posts, então
+não houve criação de posts novos para o mês-alvo. Marca confirmada: blogId 7885326 = SmartContax (instagram smartcontax).
+
+FATOS NOVOS DOS ÚLTIMOS 60 DIAS (V1, fontes consultadas em 20/12/2026)
+- Resolução do Senado nº 61/2026 (10/12/2026): alíquota de referência da CBS 2027 em 10,5%.
+  https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-61-10-dezembro-2026-800467-publicacaooriginal-182479-pl.html
+  Os posts não citam o número; o de 06/01 manda conferir alíquota e calendário com o contador.
+- Lei 15.588/2026 (DOU 16/12/2026): regime de implementação gradual do Imposto Seletivo (veículos, aeronaves, embarcações,
+  fumígenos, bebidas alcoólicas e açucaradas), efeitos a partir de 02/02/2027 (art. 40, III), regime transitório até
+  31/12/2027 (art. 22). https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm
+- EC 143/2026 (DOU 13/12/2026): IPI dos produtos sujeitos ao IS mantido até o início do IS.
+  https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm
+- ADIs 8.053 e 8.071 (STF, rel. Dias Toffoli): liminar de adiamento da CBS/IBS negada em 16/12; Plenário manteve 7 a 3 em 18/12.
+- 19/12/2026: Fazenda, AGU e Comitê Gestor do IBS propuseram ao STF acordo com as confederações para prorrogar o período de
+  testes até 1º/03/2027 (cobrança plena de CBS, IBS e IS nessa data; PIS, Cofins, IPI e IOF-Seguros até 28/02/2027).
+  Depende de homologação, sem data. Nota conjunta: "Até que o Acordo seja eventualmente aprovado pelo Supremo Tribunal
+  Federal, permanece valendo o calendário de início da Reforma em 1º de janeiro de 2027."
+  https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/
+  https://acritica.net/economia/adiamento-reforma-tributaria-depende-stf-nota-conjunta-fazenda-agu-comite-gestor-ibs/
+  CONSEQUÊNCIA: nenhum post pode afirmar data exata (1º de janeiro) de cobrança da CBS ou extinção de PIS/Cofins.
+- Lei 15.270/2025: sem decisão do STF que suspenda a lei em caráter geral; art. 16-A §1º XII e art. 6º-A §3º trazem
+  regra de transição para lucros apurados até 2025. https://www.planalto.gov.br/CCivil_03/_Ato2023-2026/2025/Lei/L15270.htm
+
+RODADAS
+V1 (sessão principal): pesquisa acima + conferência dos fatos do PLAYBOOK.
+V2 (revisor independente): rodada 1 apontou 1 item impreciso (21/12, lucros no imposto mínimo). Rodada 2 apontou 28/12
+   (frase do Imposto Seletivo imprecisa). Rodada 3: tudo correto; sugeriu "três mudanças principais" no 29/12 (aplicado).
+V3 (revisor adversarial): rodada 1 apontou o acordo de 19/12 (alta no 04/01), Lei 15.588 (28/12), exceções da Lei
+   15.270 (21/12, 29/12), slide contraditório (11/01), pró-labore (25/01), pontuação (28/01), data ambígua (29/01).
+   Rodada 2: sem itens altos; ajustes de clareza aplicados. Rodada 3: todos aprovados.
+
+ALTERAÇÕES FEITAS
+1. 21/12 irpf-socio-organizar: legenda e slide 04: lucros de 2026 entram no imposto mínimo "com exceções na regra de
+   transição para lucros apurados até 2025" (Lei 9.250 art. 16-A §1º XII, incluído pela Lei 15.270). Pontuação da lista.
+2. 28/12 cronograma-reforma: slide 02 e legenda: "O Imposto Seletivo, sobre itens como veículos, bebidas e cigarros, tem
+   início previsto em 2027, com regras de transição" (Lei 15.588/2026). Válido com ou sem homologação do acordo.
+3. 29/12 retrospectiva-2026 (só legenda): Lei 15.270 reestruturada em três mudanças principais, com regra de transição
+   e "rendimentos tributáveis de até R$ 5 mil por mês". Slide "Em 2027, a CBS passa a ser cobrada" mantido: verdadeiro
+   nos dois cenários (janeiro ou março de 2027).
+4. 04/01 TROCADO: "Desde 1º de janeiro, a CBS passou a ser cobrada / PIS e Cofins foram extintos" ficaria falso se o
+   STF homologar o acordo. Substituído por imagem de gestão "Inadimplência se evita antes do tratamento começar",
+   sem afirmação legal.
+5. 06/01 cbs-clinica-presumido (só legenda): "Confira com o seu contador a alíquota e o calendário de cobrança
+   aplicáveis em 2027."
+6. 11/01 4-numeros-semana: slide 02 corrigido ("convênios a pagar" virou "valores a receber de convênios").
+7. 25/01 o-que-e-pro-labore (só legenda): "O recomendado é que todo sócio que trabalha na empresa tenha pró-labore definido."
+8. 28/01 como-trabalhamos-raio-x (só legenda): etapas separadas por ponto e vírgula.
+9. 29/01 presumido-ou-real (só legenda): "que podem escolher", "Lucro Real anual" e "antes do primeiro pagamento de IRPJ
+   referente ao ano de 2027" (no próprio dia 29/01 vence o IRPJ do 4º tri/2026, que não confirma a opção).
+
+Demais 17 posts: aprovados sem alteração nas três rodadas.
+ATENÇÃO para a próxima execução (20/01/2027): conferir se o STF homologou o acordo; se sim, revisar o post de 06/01 já
+publicado não é possível, mas fevereiro deve refletir PIS/Cofins até 28/02 e CBS plena a partir de 1º/03/2027.

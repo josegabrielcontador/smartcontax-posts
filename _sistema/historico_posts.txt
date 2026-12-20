@@ -38,7 +38,7 @@
 2026-12-28 C cronograma-reforma | A Reforma Tributária tem uma transição longa, e saber em que etapa estamos evita decisões 
 2026-12-29 C retrospectiva-2026 | 2026 foi um ano de mudanças importantes para empresas e sócios.
 2026-12-30 C equipamento-clinica | Muitas clínicas planejam renovar equipamentos no início do ano. Antes de comprar, vale faz
-2027-01-04 I 2027-comecou-cbs | Desde 1º de janeiro, a Reforma Tributária pesa no caixa das empresas.
+2027-01-04 I inadimplencia-orcamento | Em clínica odontológica, boa parte da inadimplência nasce na conversa do orçamento, e não na cobrança. (substituiu 2027-comecou-cbs em 20/12/2026)
 2027-01-05 C decisoes-janeiro | Janeiro concentra decisões que definem o resultado da clínica no ano inteiro.
 2027-01-06 I cbs-clinica-presumido | Para a clínica odontológica no Lucro Presumido, 2027 traz uma mudança direta: PIS e Cofins
 2027-01-07 C opcao-simples-setembro | Muita gente ainda acredita que a opção pelo Simples Nacional é feita em janeiro. Não é mai
@@ -60,3 +60,4 @@
 2027-01-29 I presumido-ou-real-primeiro-pagamento | Para empresas fora do Simples Nacional, a escolha entre Lucro Presumido e Lucro Real não é
 
 # 2026-11-20: revalidação. 10 posts corrigidos (Res. CGSN 194/2026, LC 224/2025, Lei 15.270, MP 1.399). Ver 2_Dezembro_2026/validacao_revalidacao_2026-11-20.txt
+# 2026-12-20: revalidação. 1 post trocado (04/01) e 8 corrigidos por acordo STF 19/12 (CBS/IBS/IS para 01/03/2027, pendente), Lei 15.588/2026 e Lei 15.270. Ver 5_Revalidacao_20dez2026/validacao_revalidacao_2026-12-20.txt
