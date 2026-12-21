@@ -1,0 +1,38 @@
+REVISÃO SEMANAL DE 21/12/2026 (janela: 21/12 a 31/12/2026, 6 posts)
+====================================================================
+ALTERADOS
+1. 23/12 das-dezembro-janeiro (arte e legenda)
+   - Faltava a transição do regime de caixa do Simples: valores de atendimentos feitos até 31/12/2026 e ainda não recebidos
+     entram na apuração de dezembro (Res. CGSN 196/2026, DOU 24/11/2026, art. 144-C da Res. CGSN 140/2018). Quem reservasse
+     só sobre o faturamento de dezembro reservaria pouco para o DAS de 20/01/2027.
+   - Retirada a frase "dezembro costuma ter faturamento maior" (sem fonte).
+   https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria
+2. 29/12 retrospectiva-2026 (só legenda; arte mantida)
+   - Incluído: fim do regime de caixa no Simples em 2027 e acréscimo na presunção do Presumido de 10% para 20% sobre a
+     receita anual acima de R$ 5 milhões, IRPJ em janeiro e CSLL em março (LC 239/2026).
+   https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/regime-de-caixa-deixa-de-ser-utilizado-na-apuracao-do-simples-nacional
+   https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm
+
+SEM ALTERAÇÃO: 21/12, 22/12, 28/12 e 30/12 (V2 e V3 sem problema que exija correção).
+
+RODADAS: rodada 1, V3 apontou 23/12 (alta) e 29/12 (média, omissão); V2 apontou frase sem fonte no 23/12.
+Rodada 2: V2 e V3 aprovaram os dois; frase da LC 239 ajustada e reaprovada por ambos.
+
+SITUAÇÃO EM 21/12/2026
+- Acordo no STF (ADIs 8.053 e 8.071) para CBS/IBS/IS em 1º/03/2027: sem homologação e sem data. Textos valem nos dois cenários.
+- Lei 15.270/2025: em vigor, sem mudança. IN da RFB (consulta pública encerrada) ainda pode sair. PL 5854/2026 não aprovado.
+- Limite: a agenda tributária oficial de janeiro/2027 não foi localizada; vencimentos conferidos pelas normas permanentes.
+
+LEGENDA FINAL DE 29/12
+----------------------
+2026 foi um ano de mudanças importantes para empresas e sócios.
+
+A Reforma Tributária entrou em fase de teste, com empresas do regime regular informando CBS e IBS nas notas. A Lei 15.270/2025 trouxe três mudanças principais: retenção de 10% de IR sobre o valor total quando os lucros pagos pela mesma empresa à mesma pessoa física passam de R$ 50 mil no mês (com regra de transição para lucros apurados até 2025); imposto mínimo para rendas acima de R$ 600 mil no ano; e IR zerado para rendimentos tributáveis de até R$ 5 mil por mês. E os sistemas de notas precisaram se adaptar.
+
+Há ainda duas novidades para 2027: no Simples Nacional, o regime de caixa deixa de ser usado na apuração; e, no Lucro Presumido, o acréscimo na base de cálculo sobre a parcela da receita anual acima de R$ 5 milhões sobe de 10% para 20%, a partir de janeiro no IRPJ e de março na CSLL (LC 239/2026).
+
+Tudo isso pesa nas decisões de 2027.
+
+Salve e compartilhe com o seu sócio.
+
+#retrospectiva2026 #reformatributaria #lei15270 #impostoderenda #contabilidade
